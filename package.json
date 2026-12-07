@@ -1,0 +1,15 @@
+{
+  "name": "hr-dashboard-server",
+  "version": "1.0.0",
+  "description": "Backend server for HRDashboard Operations Dashboard",
+  "main": "hrserver.js",
+  "scripts": {
+    "start": "node hrserver.js",
+    "dev": "node --watch hrserver.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "sqlite3": "^5.1.7"
+  }
+}
